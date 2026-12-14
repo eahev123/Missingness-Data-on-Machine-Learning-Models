@@ -1,0 +1,7 @@
+Model,Imputation,Missingness (%),MAE,RMSE,R2,Split
+Linear Regression,Complete Baseline,0.0,49.995940654022064,86.02072651049187,0.1071967976039954,Chronological
+Random Forest,Complete Baseline,0.0,166.83615404104384,203.3880054665753,-3.991145171149152,Chronological
+Gradient Boosting,Complete Baseline,0.0,155.29736851805072,194.6558870255616,-3.571772515882749,Chronological
+Linear Regression,Complete Baseline,,52.566432405891206,91.10467976241087,0.17058188072894187,Randomized
+Random Forest,Complete Baseline,,31.98571066632886,67.34252902027603,0.5468197329054496,Randomized
+Gradient Boosting,Complete Baseline,,45.496990612763966,83.18781924468793,0.3084690440368961,Randomized
